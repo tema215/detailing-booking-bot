@@ -1,4 +1,15 @@
-.venv/
 .env
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
 __pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.idea/
 .vscode/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
